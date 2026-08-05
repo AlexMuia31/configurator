@@ -1,5 +1,5 @@
 function App() {
-  return <></>;
+  return <div className="head-text">React App</div>;
 }
 
 export default App;
